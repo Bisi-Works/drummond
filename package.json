@@ -46,7 +46,8 @@
     ],
     "host_permissions": [
       "https://openrouter.ai/*",
-      "https://web.whatsapp.com/*"
+      "https://web.whatsapp.com/*",
+      "https://novaunidas.desk.blip.ai/*"
     ]
   }
 }

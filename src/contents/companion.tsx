@@ -26,7 +26,7 @@ import { audioSummary, type AudioSummary } from "~lib/transcripts/prepare"
 
 // Precisa listar os mesmos domínios que os `hosts` dos adapters (o Plasmo lê este objeto estaticamente).
 export const config: PlasmoCSConfig = {
-  matches: ["https://app.botconversa.com.br/*", "https://web.whatsapp.com/*"]
+  matches: ["https://app.botconversa.com.br/*", "https://web.whatsapp.com/*", "https://novaunidas.desk.blip.ai/*"]
 }
 
 // A UI roda num shadow DOM: o CSS do Tailwind é injetado nele, isolado do CSS da página.
