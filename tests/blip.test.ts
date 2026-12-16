@@ -114,6 +114,8 @@ describe("blipAdapter", () => {
 
   it("lê e escreve no textarea e acha a âncora do botão", async () => {
     expect(getAdapter("novaunidas.desk.blip.ai")).toBe(blipAdapter)
+    expect(getAdapter("outrocliente.desk.blip.ai")).toBe(blipAdapter)
+    expect(getAdapter("falsodesk.blip.ai")).toBeNull()
     expect(blipAdapter.readDraft()).toBe("rascunho")
     expect(await blipAdapter.writeDraft("novo texto")).toBe(true)
     expect(blipAdapter.readDraft()).toBe("novo texto")

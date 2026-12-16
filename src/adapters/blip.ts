@@ -108,7 +108,7 @@ export const readBlipTicketId = (root: ParentNode): string | null =>
 
 export const blipAdapter: ChatAdapter = {
   id: "blip",
-  hosts: ["novaunidas.desk.blip.ai"],
+  hosts: ["desk.blip.ai"],
   features: { pitaco: false, dayTracking: false, coaching: false },
 
   getComposer: () => document.querySelector<HTMLElement>(SELECTORS.composer),

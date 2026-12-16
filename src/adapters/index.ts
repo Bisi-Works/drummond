@@ -6,4 +6,4 @@ import { whatsappAdapter } from "./whatsapp"
 const adapters: ChatAdapter[] = [botconversaAdapter, whatsappAdapter, blipAdapter]
 
 export const getAdapter = (hostname: string): ChatAdapter | null =>
-  adapters.find((adapter) => adapter.hosts.includes(hostname)) ?? null
+  adapters.find(({ hosts }) => hosts.some((host) => hostname === host || hostname.endsWith(`.${host}`))) ?? null
