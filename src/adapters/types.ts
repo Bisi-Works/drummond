@@ -103,7 +103,7 @@ export interface HeaderSlot {
  */
 export interface ChatAdapter {
   id: string
-  /** Hostnames atendidos (o `matches` do content script precisa listar os mesmos domínios). */
+  /** Hostnames atendidos, com os subdomínios deles (o `matches` do content script precisa listar os mesmos domínios). */
   hosts: string[]
   /**
    * Recursos além do Revisar (que toda plataforma tem): o Pitaco, a barra do dia (com o tracking

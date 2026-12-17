@@ -1,7 +1,7 @@
 {
   "name": "drummond-by-bw",
   "displayName": "Drummond by BW",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "description": "Revisão e coaching de mensagens de vendas no Botconversa com IA (uso interno).",
   "author": "BW <bw@bisi.works>",
   "private": true,
@@ -46,7 +46,8 @@
     ],
     "host_permissions": [
       "https://openrouter.ai/*",
-      "https://web.whatsapp.com/*"
+      "https://web.whatsapp.com/*",
+      "https://*.desk.blip.ai/*"
     ]
   }
 }
